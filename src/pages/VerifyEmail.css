@@ -1,0 +1,129 @@
+.verify-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.verify-box {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.verify-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.verify-box h1 {
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.verify-subtitle {
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+}
+
+.verify-email {
+  background: var(--bg-gray);
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  margin: 1rem 0;
+  word-break: break-all;
+}
+
+.verify-error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  margin: 1rem 0;
+}
+
+.verify-success {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  margin: 1rem 0;
+}
+
+.verify-hint {
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  opacity: 0.8;
+}
+
+.verify-info {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  margin: 1rem 0;
+}
+
+.verify-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.verify-btn {
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.verify-btn.primary {
+  background: var(--primary);
+  color: white;
+}
+
+.verify-btn.primary:hover:not(:disabled) {
+  background: var(--primary-dark);
+}
+
+.verify-btn.secondary {
+  background: #10b981;
+  color: white;
+}
+
+.verify-btn.secondary:hover {
+  background: #059669;
+}
+
+.verify-btn.outline {
+  background: white;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.verify-btn.outline:hover {
+  background: var(--bg-gray);
+}
+
+.verify-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.verify-footer {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-light);
+  font-size: 0.875rem;
+}
